@@ -1,0 +1,36 @@
+*.iml
+.gradle
+/local.properties
+local.properties
+
+# IDE
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/other.xml
+
+# Build outputs
+/build
+**/build
+/captures
+
+# Native
+.externalNativeBuild
+.cxx
+
+# OS
+.DS_Store
+
+# Kotlin
+*.kotlin_module
+
+# Signing
+*.jks
+*.keystore
+
+# Secrets
+*.env
